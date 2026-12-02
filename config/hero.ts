@@ -9,7 +9,7 @@ export const heroConfig: HeroConfig = {
     intervalMs: 4000,
   },
   waveEmoji: PeaceHandSticker,
-  headline: "“The best way to learn is to build.”",
+  headline: "Levitating",
   description:
     "Most days, I'm turning my rough ideas into actual things, figuring out the messy parts, and sharing what I learn along the way.",
   descriptionHighlight: "sharing",
