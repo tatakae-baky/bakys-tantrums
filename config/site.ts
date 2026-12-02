@@ -55,9 +55,13 @@ export const trazoColophonConfig: TrazoColophonConfig = {
   href: "https://trazo.akoder.xyz/library?utm_source=akoder.xyz&utm_medium=referral&utm_campaign=portfolio_stickers&utm_content=site_colophon",
 };
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "") ||
+  "https://bakys-tantrums.vercel.app";
+
 export const siteConfig: PortfolioConfig = {
   meta: {
-    url: "https://akoder.xyz",
+    url: siteUrl,
     title: "Jubair AL Baky",
     titleTemplate: "%s | Jubair AL Baky",
     shortTitle: "Jubair AL Baky",
@@ -78,7 +82,7 @@ export const siteConfig: PortfolioConfig = {
       "Baky",
       "SaaS",
     ],
-    authors: [{ name: "Jubair AL Baky", url: "https://akoder.xyz" }],
+    authors: [{ name: "Jubair AL Baky", url: siteUrl }],
     creator: "Jubair AL Baky",
     publisher: "Jubair AL Baky",
     classification: "Portfolio",
@@ -126,17 +130,17 @@ export const siteConfig: PortfolioConfig = {
         allow: "/",
         disallow: ["/api/"],
       },
-      sitemap: "https://akoder.xyz/sitemap.xml",
+      sitemap: `${siteUrl}/sitemap.xml`,
     },
     sitemap: [
-      { url: "https://akoder.xyz", changeFrequency: "monthly", priority: 1 },
+      { url: siteUrl, changeFrequency: "monthly", priority: 1 },
       {
-        url: "https://akoder.xyz/testimonials",
+        url: `${siteUrl}/testimonials`,
         changeFrequency: "monthly",
         priority: 0.6,
       },
       {
-        url: "https://akoder.xyz/sponsor",
+        url: `${siteUrl}/sponsor`,
         changeFrequency: "monthly",
         priority: 0.6,
       },
