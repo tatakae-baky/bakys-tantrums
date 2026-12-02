@@ -1,0 +1,194 @@
+.avatar {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: calc(var(--radius) + 4px);
+  background:
+    radial-gradient(
+      circle at 30% 20%,
+      color-mix(in oklch, var(--background) 65%, transparent),
+      transparent 70%
+    ),
+    color-mix(in oklch, var(--muted) 55%, var(--background));
+  box-shadow: inset 0 0 0 1px
+    color-mix(in oklch, var(--border) 70%, transparent);
+  isolation: isolate;
+}
+
+@media (min-width: 640px) {
+  .avatar {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+}
+
+.luffy {
+  translate: -5% 25%;
+  scale: 1.5;
+}
+
+.base {
+  opacity: 1;
+}
+
+.incoming {
+  opacity: 0;
+}
+
+.scanlines {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 2px,
+    color-mix(in oklch, var(--foreground) 16%, transparent) 2px 3px
+  );
+  mix-blend-mode: overlay;
+}
+
+.avatar[data-glitching="true"] .base {
+  animation: base-glitch 420ms steps(1, end) both;
+}
+
+.avatar[data-glitching="true"] .incoming {
+  animation: incoming-glitch 420ms steps(1, end) both;
+}
+
+.avatar[data-glitching="true"] .scanlines {
+  animation: scan 420ms steps(4, end) both;
+}
+
+@keyframes base-glitch {
+  0% {
+    transform: translate(0);
+    opacity: 1;
+  }
+  8% {
+    transform: translate(-2px, 0) skewX(-5deg);
+    opacity: 0.9;
+  }
+  16% {
+    transform: translate(2px, -1px) skewX(4deg);
+    opacity: 0.65;
+  }
+  24% {
+    transform: translate(-1px, 1px) skewX(-2deg);
+    opacity: 1;
+  }
+  32% {
+    transform: translate(2px, 0) skewX(3deg);
+    opacity: 0.5;
+  }
+  40% {
+    transform: translate(-2px, 0) skewX(-3deg);
+    opacity: 0.9;
+  }
+  48% {
+    transform: translate(1px, -1px);
+    opacity: 0.35;
+  }
+  56% {
+    transform: translate(0);
+    opacity: 0.15;
+  }
+  100% {
+    transform: translate(0);
+    opacity: 0;
+  }
+}
+
+@keyframes incoming-glitch {
+  0% {
+    opacity: 0;
+    transform: translate(0);
+    clip-path: inset(0 0 100% 0);
+  }
+  8% {
+    opacity: 1;
+    transform: translate(2px, 0);
+    clip-path: inset(0 0 55% 0);
+  }
+  16% {
+    opacity: 0.55;
+    transform: translate(-2px, 0);
+    clip-path: inset(30% 0 45% 0);
+  }
+  24% {
+    opacity: 0.9;
+    transform: translate(1px, 0);
+    clip-path: inset(65% 0 0 0);
+  }
+  32% {
+    opacity: 0.65;
+    transform: translate(-1px, 0);
+    clip-path: inset(0 0 0 0);
+  }
+  40% {
+    opacity: 1;
+    transform: translate(2px, 0);
+    clip-path: inset(15% 0 60% 0);
+  }
+  48% {
+    opacity: 0.8;
+    transform: translate(-1px, 0);
+    clip-path: inset(0 0 0 0);
+  }
+  56% {
+    opacity: 1;
+    transform: translate(0);
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes scan {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  12% {
+    opacity: 0.9;
+  }
+  55% {
+    opacity: 0.45;
+  }
+  85% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar[data-glitching="true"] .base,
+  .avatar[data-glitching="true"] .incoming,
+  .avatar[data-glitching="true"] .scanlines {
+    animation: none;
+  }
+
+  .incoming {
+    opacity: 0;
+  }
+}

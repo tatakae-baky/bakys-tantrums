@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <g transform="rotate(-7 128 128)">
+    <!-- Paper shadow -->
+    <path d="M58 42h112l28 28v138q0 10-10 10H58q-10 0-10-10V52q0-10 10-10Z" transform="translate(5 8)" fill="#1c2736" opacity="0.12" />
+    <!-- White paper cutout rim -->
+    <path d="M58 42h112l28 28v138q0 10-10 10H58q-10 0-10-10V52q0-10 10-10Z" fill="#ffffff" stroke="#ffffff" stroke-width="18" stroke-linejoin="round" />
+    <!-- Paper body -->
+    <path d="M58 42h112l28 28v138q0 10-10 10H58q-10 0-10-10V52q0-10 10-10Z" fill="#eef6fc" stroke="#2c3e55" stroke-width="7" stroke-linejoin="round" />
+    <!-- Folded corner -->
+    <path d="M170 42v28h28Z" fill="#bad7eb" stroke="#2c3e55" stroke-width="7" stroke-linejoin="round" />
+    <!-- Accent header stripe -->
+    <rect x="70" y="72" width="64" height="14" rx="5" fill="#6fa8dc" stroke="#2c3e55" stroke-width="5" />
+    <!-- Written lines -->
+    <path d="M70 112h104M70 138h92M70 164h66M70 190h48" stroke="#2c3e55" stroke-width="7" stroke-linecap="round" opacity="0.72" />
+    <!-- Halftone dots -->
+    <g fill="#2c3e55" opacity="0.28">
+      <circle cx="74" cy="196" r="2.5" />
+      <circle cx="88" cy="196" r="2.5" />
+      <circle cx="102" cy="196" r="2.5" />
+      <circle cx="81" cy="206" r="2.5" />
+      <circle cx="95" cy="206" r="2.5" />
+    </g>
+    <!-- Tilted pen cutout -->
+    <g transform="rotate(28 176 156)">
+      <path d="M164 84h24v96l-12 24-12-24V84Z" fill="#ffffff" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" />
+      <path d="M164 84h24v20h-24V84Z" fill="#f8ad5e" stroke="#2c3e55" stroke-width="6" stroke-linejoin="round" />
+      <path d="M164 104h24v76h-24v-76Z" fill="#508fd5" stroke="#2c3e55" stroke-width="6" stroke-linejoin="round" />
+      <path d="M164 180h24l-12 24-12-24Z" fill="#f8dcb2" stroke="#2c3e55" stroke-width="6" stroke-linejoin="round" />
+      <path d="M172 196h8l-4 8-4-8Z" fill="#2c3e55" />
+    </g>
+  </g>
+</svg>

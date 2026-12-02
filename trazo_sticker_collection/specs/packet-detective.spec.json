@@ -1,0 +1,250 @@
+{
+  "id": "packet-detective",
+  "name": "Packet Detective",
+  "category": "technology",
+  "tags": [
+    "Wireshark",
+    "network analyzer",
+    "packets",
+    "networking"
+  ],
+  "seed": 66,
+  "rough": 1.18,
+  "parts": [
+    {
+      "base": "#b7a4d9",
+      "outline": 5,
+      "shape": {
+        "stroke": [
+          [
+            155,
+            157
+          ],
+          [
+            206,
+            211
+          ]
+        ],
+        "width": 27
+      },
+      "light": [
+        {
+          "tone": 1,
+          "shape": {
+            "stroke": [
+              [
+                163,
+                164
+              ],
+              [
+                196,
+                199
+              ]
+            ],
+            "width": 8
+          }
+        }
+      ]
+    },
+    {
+      "base": "#8ec8e8",
+      "outline": 6,
+      "shape": {
+        "ellipse": [
+          111,
+          104,
+          73,
+          73,
+          -10
+        ]
+      },
+      "light": [
+        {
+          "tone": 2,
+          "shape": {
+            "ellipse": [
+              86,
+              73,
+              28,
+              13,
+              -30
+            ]
+          }
+        },
+        {
+          "tone": 1,
+          "shape": {
+            "ellipse": [
+              81,
+              82,
+              40,
+              20,
+              -30
+            ]
+          }
+        }
+      ],
+      "shade": [
+        {
+          "tone": 1,
+          "shape": {
+            "ellipse": [
+              137,
+              131,
+              35,
+              17,
+              30
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "base": "#e6f3f8",
+      "outline": 3,
+      "shape": {
+        "ellipse": [
+          111,
+          104,
+          53,
+          53,
+          -10
+        ]
+      },
+      "light": [
+        {
+          "tone": 2,
+          "shape": {
+            "ellipse": [
+              93,
+              81,
+              21,
+              10,
+              -30
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "base": "#f28e83",
+      "outline": 3,
+      "shape": {
+        "ellipse": [
+          107,
+          106,
+          17,
+          12,
+          -15
+        ]
+      }
+    },
+    {
+      "base": "#f4bd6c",
+      "outline": 3,
+      "shape": {
+        "ellipse": [
+          143,
+          91,
+          12,
+          9,
+          20
+        ]
+      }
+    },
+    {
+      "base": "#8bc69b",
+      "outline": 3,
+      "shape": {
+        "ellipse": [
+          126,
+          128,
+          13,
+          9,
+          -20
+        ]
+      }
+    }
+  ],
+  "details": [
+    {
+      "fill": "#6d7da6",
+      "shape": {
+        "stroke": [
+          [
+            88,
+            110
+          ],
+          [
+            99,
+            99
+          ],
+          [
+            109,
+            110
+          ]
+        ],
+        "width": 4
+      }
+    },
+    {
+      "fill": "#6d7da6",
+      "shape": {
+        "stroke": [
+          [
+            127,
+            94
+          ],
+          [
+            137,
+            104
+          ],
+          [
+            127,
+            114
+          ]
+        ],
+        "width": 4
+      }
+    },
+    {
+      "fill": "#5d4a5c",
+      "shape": {
+        "stroke": [
+          [
+            104,
+            145
+          ],
+          [
+            116,
+            151
+          ],
+          [
+            128,
+            145
+          ]
+        ],
+        "width": 4
+      }
+    },
+    {
+      "fill": "#f2a0a4",
+      "shape": {
+        "ellipse": [
+          74,
+          142,
+          5,
+          5,
+          0
+        ]
+      }
+    }
+  ],
+  "face": {
+    "cx": 111,
+    "cy": 112,
+    "gap": 20,
+    "size": 0.45,
+    "blush": false
+  }
+}
