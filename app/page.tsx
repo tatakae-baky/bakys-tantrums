@@ -47,12 +47,19 @@ export async function generateMetadata(
 
   const url = `https://${host}`;
   const parentMetadata = await parent;
+  const imageUrl = new URL(siteConfig.meta.ogImage.url, url).toString();
 
   return {
+    metadataBase: new URL(url),
     alternates: { canonical: url },
     openGraph: {
       ...parentMetadata.openGraph,
       url,
+      images: [{ ...siteConfig.meta.ogImage, url: imageUrl }],
+    },
+    twitter: {
+      ...parentMetadata.twitter,
+      images: [imageUrl],
     },
   };
 }
