@@ -32,6 +32,30 @@ import type { SectionId } from "@/config/types";
 import type { ReactElement } from "react";
 import { Suspense } from "react";
 import type { ProjectExplorerItem } from "@/components/project-explorer";
+import { headers } from "next/headers";
+import type { Metadata, ResolvingMetadata } from "next";
+
+export async function generateMetadata(
+  _: unknown,
+  parent: ResolvingMetadata,
+): Promise<Metadata> {
+  const host = (await headers()).get("host")?.toLowerCase();
+
+  if (host !== "bakys-tantrums.vercel.app") {
+    return {};
+  }
+
+  const url = `https://${host}`;
+  const parentMetadata = await parent;
+
+  return {
+    alternates: { canonical: url },
+    openGraph: {
+      ...parentMetadata.openGraph,
+      url,
+    },
+  };
+}
 
 /* The explorer never reads case-study content, tags, or status, so those
    fields stay on the server instead of crossing the client boundary. */
