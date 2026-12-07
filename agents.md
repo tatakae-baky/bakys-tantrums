@@ -201,17 +201,19 @@ The home page is a loop, not a hand-written layout.
   new illustrations at 36px and 16px on both themes. Keep the New label beside
   the title so it leaves the illustration visible.
 - `experience` renders `config/experience.ts` directly under the hero. Each
-  entry follows the Projects year-folder and row layout, with a 40px
-  `idea-spark.png` sticker beside its paper-cut period label, followed by a
-  role/company row and an external arrow when `companyUrl` is set. Summary,
-  bullet highlights, and optional dashed technology chips sit beneath.
-  `location`, `companyUrl`, and `technologies` are optional item fields. The
-  section uses the same handwritten `SideNote` treatment as Writing.
+  entry keeps the Projects row rhythm: a 32px hashtag sticker, the role, and
+  the paper-cut period label on the same line, then the company and location
+  right-aligned, with an external arrow when `companyUrl` is set. On narrow
+  widths the period, company, and arrow wrap below the role. Summary, bullet
+  highlights, and optional dashed technology chips sit beneath. `location`,
+  `companyUrl`, and `technologies` are optional item fields. The section uses
+  the same handwritten `SideNote` treatment as Writing.
 - `projects` (Projects) keeps the year folders and paper hover card. The
   `projectsSectionConfig.title` feeds both the heading and the project page back
   link. Rows show the
   name plus `tagline`, a Scribbles arrow, and no status pills, and open the
-  live site. `HomeProjectExplorer` supplies open and closed Trazo folders to
+  live site, or the case study when a project has no live URL.
+  `HomeProjectExplorer` supplies open and closed Trazo folders to
   the shared explorer's year toggle. `/project/[id]` is one narrow, vertically
   centered column that fits the viewport without scrolling. `data-project-page` drops the frame
   borders and gutters, like the 404. It shows a handwritten (Caveat) "Projects"

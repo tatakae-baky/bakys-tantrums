@@ -81,6 +81,14 @@ async function findIconUrls(liveUrl) {
 }
 
 async function syncIcon(project) {
+  if (!project.liveUrl) {
+    const existing = previous[project.id];
+    console.warn(
+      `${project.title}: No live URL. ${existing ? "Keeping the saved icon" : "Using the folder icon"}.`,
+    );
+    return [project.id, existing];
+  }
+
   const failures = [];
 
   for (const href of await findIconUrls(project.liveUrl)) {

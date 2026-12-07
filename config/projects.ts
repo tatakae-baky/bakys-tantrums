@@ -47,6 +47,25 @@ export const projectsConfig: Project[] = [
     enabled: true,
   },
   {
+    id: "soil-sage",
+    title: "Soil Sage",
+    tagline: "AI soil and crop diagnosis for farms",
+    description:
+      "A full-stack farming platform with role-based workflows and Gemini-powered soil and crop image diagnosis.",
+    content:
+      "Farmers, landowners, admins, and field staff each get their own workflow for consultations, rental requests, and soil profiles. Soil and crop photos run through Gemini for a diagnosis, with the records stored in MongoDB behind an Express API.",
+    image: "/soil-sage.jpg",
+    imageAlt: "Soil Sage farm map with water erosion risk overlays",
+    imageTone: "light",
+    githubUrl: "https://github.com/tatakae-baky/Soil-Sage",
+    tags: ["React", "Express", "MongoDB", "Gemini API", "CSE570"],
+    year: 2026,
+    status: "shipped",
+    category: "Full-stack AI",
+    order: 3,
+    enabled: true,
+  },
+  {
     id: "shodai-ghor",
     title: "Shodai Ghor",
     tagline: "Share surplus food, waste less",
@@ -64,7 +83,7 @@ export const projectsConfig: Project[] = [
     year: 2024,
     status: "shipped",
     category: "Social impact",
-    order: 3,
+    order: 4,
     enabled: true,
   },
 ];
