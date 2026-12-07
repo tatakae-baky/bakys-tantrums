@@ -656,7 +656,12 @@ export function GitHubActivity({
 }: {
   calendars: GitHubYearCalendar[];
 }) {
-  const [selectedYear, setSelectedYear] = useState(calendars[0]?.year ?? 0);
+  const [selectedYear, setSelectedYear] = useState(
+    () =>
+      calendars.find(({ year }) => year === copy.defaultYear)?.year ??
+      calendars[0]?.year ??
+      0,
+  );
   const active =
     calendars.find((entry) => entry.year === selectedYear) ?? calendars[0];
 

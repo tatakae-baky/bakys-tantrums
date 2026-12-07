@@ -30,6 +30,8 @@ export const githubRepoStickers: readonly StickerDef[] = [
 ];
 
 export const githubSectionConfig = {
+  defaultYear: 2025,
+  hiddenYears: [2022, 2023, 2024] as readonly number[],
   calendarLabel: "Daily GitHub contributions",
   yearFilterLabel: "Filter contributions by year",
   minWeeks: 57,

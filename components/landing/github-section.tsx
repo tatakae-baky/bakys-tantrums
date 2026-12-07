@@ -8,14 +8,16 @@ export async function GitHubSection() {
   const years = await fetchGithubData(siteConfig.personal.githubUsername);
   const currentYear = years[0]?.year;
 
-  const calendars = years.flatMap(({ year, contributions }) => {
-    const calendar = buildActivityCalendar(
-      contributions,
-      githubSectionConfig.minWeeks,
-      year === currentYear,
-    );
-    return calendar ? [{ year, calendar }] : [];
-  });
+  const calendars = years
+    .filter(({ year }) => !githubSectionConfig.hiddenYears.includes(year))
+    .flatMap(({ year, contributions }) => {
+      const calendar = buildActivityCalendar(
+        contributions,
+        githubSectionConfig.minWeeks,
+        year === currentYear,
+      );
+      return calendar ? [{ year, calendar }] : [];
+    });
 
   if (calendars.length === 0) {
     return null;
