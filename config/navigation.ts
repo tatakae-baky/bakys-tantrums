@@ -9,7 +9,7 @@ export const navigationConfig = {
   githubLabel: "View source on GitHub (opens in a new tab)",
   resumeLabel: "View resume (opens in a new tab)",
   resumeUrl:
-    "https://drive.google.com/file/d/1fv0sgzbj8wF5jIj6JYqseaGL7ckQfe-n/view?usp=sharing",
+    "https://drive.google.com/file/d/17WXtJgQXbBz47-sRJUAqsTdWWr090OK7/view?usp=sharing",
 };
 
 export const navigationItems: SiteNavigationItem[] = [
